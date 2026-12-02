@@ -1,13 +1,13 @@
 {
   "login": "echoo19",
-  "observedOn": "2026-11-30",
+  "observedOn": "2026-12-01",
   "stage": "elder",
-  "behavior": "blaze",
-  "reason": "271 contributions: one of the year's biggest days",
-  "totalContributions": 8758,
+  "behavior": "fly",
+  "reason": "102 contributions: out flying",
+  "totalContributions": 8860,
   "nextStage": null,
-  "growth": 0.781,
-  "currentStreak": 8,
+  "growth": 0.782,
+  "currentStreak": 9,
   "longestStreak": 58,
   "horns": "gold antler",
   "crest": "spikes",
@@ -21,18 +21,18 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.5555555555555556
+      "share": 0.6
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.1111111111111111
+      "share": 0.1
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.1111111111111111
+      "share": 0.1
     }
   ],
-  "season": "autumn"
+  "season": "winter"
 }
