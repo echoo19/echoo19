@@ -1,18 +1,18 @@
 {
   "login": "echoo19",
-  "observedOn": "2026-12-18",
+  "observedOn": "2026-12-19",
   "stage": "elder",
-  "behavior": "fly",
-  "reason": "14 contributions: out flying",
+  "behavior": "lounge",
+  "reason": "1 quiet day: awake, guarding the hoard",
   "totalContributions": 8940,
   "nextStage": null,
   "growth": 0.784,
-  "currentStreak": 3,
+  "currentStreak": 0,
   "longestStreak": 58,
   "horns": "gold antler",
   "crest": "spikes",
   "pattern": "bands",
-  "ember": 1,
+  "ember": 0,
   "hoard": {
     "stars": 47,
     "gems": 1
